@@ -1,26 +1,142 @@
-/* ===== CPV LEVERLESS BASIC SKIN ===== */
+/* =====================================================
+   CPV CUSTOM SKIN — FIGHTBOX F10-EX
+   Couleurs inversées :
+   - Directions = NOIR
+   - Actions = BLANC
+   - Utility = BLANC
+   Placement fidèle modèle officiel
+   ===================================================== */
 
 body {
   background: transparent;
 }
 
-/* Main container */
 .gamepad {
+  position: relative;
+  width: 640px;
+  height: 320px;
   background: transparent;
 }
 
-/* Buttons */
-.button {
-  width: 48px;
-  height: 48px;
+/* =========================
+   STYLE GÉNÉRAL
+   ========================= */
+.button,
+.dpad-left,
+.dpad-down,
+.dpad-right,
+.button-up,
+.button-l3,
+.button-r3,
+.select {
+  position: absolute;
   border-radius: 50%;
-  background: #111;
-  border: 2px solid #555;
-  margin: 6px;
+  box-sizing: border-box;
 }
 
-/* Button when pressed */
-.button.pressed {
-  background: #00ff88;
-  box-shadow: 0 0 10px #00ff88;
+/* =========================
+   DIRECTIONS (NOIR)
+   ========================= */
+.dpad-left,
+.dpad-down,
+.dpad-right {
+  width: 46px;
+  height: 46px;
+  background: #111;
+  border: 2px solid #444;
+}
+
+/* Jump (gros bouton) */
+.button-up {
+  width: 60px;
+  height: 60px;
+  background: #111;
+  border: 2px solid #444;
+}
+
+/* =========================
+   BOUTONS ACTION (BLANC)
+   ========================= */
+.button {
+  width: 46px;
+  height: 46px;
+  background: #eee;
+  border: 2px solid #aaa;
+}
+
+/* =========================
+   BOUTONS BLANCS (UTILITY)
+   ========================= */
+.button-l3,
+.button-r3,
+.select {
+  width: 40px;
+  height: 40px;
+  background: #eee;
+  border: 2px solid #aaa;
+}
+
+/* =========================
+   POSITIONS — FIDÈLES PHOTO
+   ========================= */
+/* Directions */
+.dpad-left  { left: 70px;  top: 135px; }
+.dpad-down  { left: 125px; top: 135px; }
+.dpad-right { left: 180px; top: 135px; }
+
+/* Jump */
+.button-up {
+  left: 125px;
+  top: 195px;
+}
+
+/* Utility */
+.button-l3 { left: 125px; top: 75px; }
+.select    { left: 70px;  top: 235px; }
+.button-r3 { left: 180px; top: 235px; }
+
+/* Actions — ligne du haut */
+.button-x  { left: 330px; top: 80px; }
+.button-y  { left: 385px; top: 80px; }
+.button-lb { left: 440px; top: 80px; }
+.button-rb { left: 495px; top: 80px; }
+
+/* Actions — ligne du bas */
+.button-a  { left: 330px; top: 135px; }
+.button-b  { left: 385px; top: 135px; }
+.button-lt { left: 440px; top: 135px; }
+.button-rt { left: 495px; top: 135px; }
+
+/* =========================
+   ÉTATS APPUYÉS (VISIBLES)
+   ========================= */
+
+/* Directions pressées */
+.dpad-left.pressed,
+.dpad-down.pressed,
+.dpad-right.pressed,
+.button-up.pressed {
+  background: #ff3b3b !important;
+  box-shadow: 0 0 14px rgba(255,60,60,0.9);
+}
+
+/* Actions pressées */
+.button-x.pressed,
+.button-y.pressed,
+.button-lb.pressed,
+.button-rb.pressed,
+.button-a.pressed,
+.button-b.pressed,
+.button-lt.pressed,
+.button-rt.pressed {
+  background: #ffffff !important;
+  box-shadow: 0 0 14px rgba(255,255,255,0.9);
+}
+
+/* Utility pressés */
+.button-l3.pressed,
+.button-r3.pressed,
+.select.pressed {
+  background: #ffffff !important;
+  box-shadow: 0 0 12px rgba(255,255,255,1);
 }
